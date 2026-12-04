@@ -1,0 +1,17 @@
+{
+  "name": "@rrglab/captains-bridge",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test lib/skills/*.test.mjs scripts/capability-inventory.test.mjs"
+  },
+  "exports": {
+    "./inventory": "./lib/capability-inventory.mjs",
+    "./skills": "./lib/skills/skill-registry.mjs",
+    "./toolshed": "./lib/skills/skill-toolshed.mjs"
+  }
+}
