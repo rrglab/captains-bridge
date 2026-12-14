@@ -2,7 +2,7 @@
   "name": "@rrglab/captains-bridge",
   "version": "0.1.0",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=18"
   },
